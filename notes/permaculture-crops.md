@@ -1,7 +1,7 @@
 ---
 title: Permaculture Crops
 created: 2024-07-23T10:19:26-04:00
-updated: 2026-12-07T09:49:21-05:00
+updated: 2026-12-07T09:53:50-05:00
 tags: []
 author: Stephen Synchronicity
 source: mobile.android
@@ -403,30 +403,7 @@ Keep soluble nitrogen moderate in the trench blend: finished compost and charged
 
 ## JADAM
 
-JADAM is an ultra-low-cost, self-reliant organic farming system developed in South Korea by chemist and agriculturist Youngsang Cho. The name is an abbreviation of the Korean phrase _Jayeon-ul Damun Saramdeul_, which translates to "people who resemble nature." In the context of permaculture, JADAM serves as a powerful practical toolkit that perfectly aligns with permaculture's core design principles—specifically *"Produce No Waste,"* *"Use & Value Renewable Resources,"* and *"Obtain a Yield."* [1](https://www.youtube.com/watch?v=570b5aUQNSM&t=235), [2](https://permies.com/t/72060/JADAM-method-farming), [3](https://www.harmonia.institute/what-is-jadam-organic-farming-a-complete-guide-to-ultra-low-cost-regenerative-agriculture/)
 
-While it evolved out of Korean Natural Farming (KNF), JADAM intentionally strips away complex, expensive, and commercialized inputs (like brown sugar or specialized imports). Instead, it teaches growers how to be entirely self-sufficient by creating potent biological amendments using nothing but local wild resources, crop residues, and water. [1](https://worldpermacultureassociation.com/liquid-fertilizers-how-to-make-them/), [2](https://www.youtube.com/watch?v=570b5aUQNSM&t=235), [3](https://www.harmonia.institute/what-is-jadam-organic-farming-a-complete-guide-to-ultra-low-cost-regenerative-agriculture/)
-
-### Core Concept: The SESE Principles
-
-JADAM operates under a framework known as **SESE**: **S**imple, **E**asy, **S**cientific, and **E**ffective. Its goal is to return technological sovereignty to the farmer so that anyone can manage thousands of acres—or a backyard food forest—for next to no money. [1](https://en.jadam.kr/com/com-1.html), [2](https://www.youtube.com/watch?v=570b5aUQNSM&t=235)
-
-### The 4 Major JADAM Inputs Used in Permaculture
-
-Permaculturists frequently integrate JADAM recipes into their soil-building and pest-management systems because they are decentralized and utilize local "waste" streams:
-
-- **JADAM Microorganism Solution (JMS):** Considered the backbone of the system. Instead of buying commercial bio-inoculants, you harvest a handful of rich leaf mold soil from a nearby healthy forest. You ferment these indigenous microorganisms (IMOs) in a bucket of water using boiled potatoes (as a carbohydrate food source) and sea salt. It breeds billions of native microbes to drench into your soil, rapidly improving soil structure and root depth. [1](https://www.youtube.com/watch?v=6-CfEKPo6xY&t=53), [2](https://www.youtube.com/shorts/3a2_t2F76xE), [3](https://www.homegrowncoop.org/solutions/how-to-start-jadam-organic-farming-low-cost-steps-for-sustainable-agriculture/)
-- **JADAM Liquid Fertilizer (JLF):** A "like-for-like" nutrient cycle. You put wild grasses, crop residues, weeds, or food waste into a barrel, fill it with water, and let it undergo a continuous anaerobic fermentation. This creates a completely free, highly bio-available liquid fertilizer that mirrors how nutrients recycle on a forest floor. [1](https://www.youtube.com/watch?v=MDzvIN9AEH4&t=481), [2](https://www.youtube.com/watch?v=570b5aUQNSM&t=235), [3](https://worldpermacultureassociation.com/liquid-fertilizers-how-to-make-them/), [4](https://www.facebook.com/groups/permaculturenz/posts/2521228108146368/)
-- **JADAM Wetting Agent (JWA):** A natural, eco-friendly liquid surfactant made from canola/castor oil and potassium hydroxide. It breaks the surface tension of water, allowing natural foliar sprays to smoothly coat and stick to plant leaves without washing away. [1](https://www.youtube.com/watch?v=_63xa8bEUzM&t=144), [2](https://kimchime.com.au/blog-home/organic-farming-jadam/?srsltid=AYCX9vLWizFbRSW6gMn4KH7Ea4syqYZFPZMR0jvOUgPVFgevG0Evs5jD), [3](https://www.harmonia.institute/what-is-jadam-organic-farming-a-complete-guide-to-ultra-low-cost-regenerative-agriculture/)
-- **JADAM Sulfur (JS) & Herbal Solutions (JHS):** Used for natural pest and disease control. By combining JWA with melted raw sulfur or boiled highly-potent local herbs (like garlic or wild mint), growers create powerful fungicides and pesticides that comply with strict organic regulations. [1](https://www.youtube.com/watch?v=5EY6lOfICbw&t=148), [2](https://en.jadam.kr/com/com-1.html), [3](https://www.youtube.com/watch?v=_63xa8bEUzM&t=144), [4](https://www.youtube.com/watch?v=6-CfEKPo6xY&t=53), [5](https://www.harmonia.institute/what-is-jadam-organic-farming-a-complete-guide-to-ultra-low-cost-regenerative-agriculture/)
-
-### How JADAM Complements Permaculture Philosophy
-
-- **Radical Self-Reliance:** Permaculture emphasizes localizing supply chains. JADAM ensures you never have to purchase commercial organic fertilizers, bagged compost, or bottled pesticides again. [1](https://www.linkedin.com/posts/jonathanwells369_jadam-stands-for-jayonul-damun-saramdeul-activity-7332799302659883008-Znw-), [2](https://en.jadam.kr/com/com-1.html)
-- **Accepting Anaerobic Processes:** While traditional organic farming and permaculture often over-index on highly aerated compost teas, JADAM values anaerobic putrefaction. It recognizes that anaerobic microbes are natural, powerful decomposers crucial to balanced living ecosystems. [1](https://www.facebook.com/groups/permaculturenz/posts/2521228108146368/), [2](https://www.youtube.com/watch?v=MDzvIN9AEH4&t=481)
-- **Open-Source Knowledge:** True to permaculture's third ethic of "Fair Share," JADAM’s formulations are explicitly unpatented and open-source, intended to be freely modified and shared globally. [1](https://permies.com/t/72060/JADAM-method-farming), [2](https://worldpermacultureassociation.com/liquid-fertilizers-how-to-make-them/)
-
-If you are looking to scale up a permaculture design or food forest without spending a fortune on external store-bought inputs, JADAM is often the missing operational manual that makes it financially viable. [1](https://www.youtube.com/watch?v=YQnoWWw6k0Y), [2](https://www.harmonia.institute/what-is-jadam-organic-farming-a-complete-guide-to-ultra-low-cost-regenerative-agriculture/)
 ### Farm Profile & Site Diagnostic
 
 - **Location & Climate:** USDA Zone 8b, Southeast Georgia (below the Fall Line). Hot, humid, extended growing season; mild winters with erratic warm snaps; proximity to coastal/marsh humidity.
